@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>포트폴리오</title>
+<script>
+/* ------------------------------------------------------------------
+   여기부터 "내용 끝" 표시까지만 고칩니다.
+   - 따옴표(" ") 안의 글자만 바꿉니다. 따옴표, 쉼표, 괄호는 그대로 둡니다.
+   - 항목을 늘리려면 { ... }, 한 덩어리를 복사해서 바로 아래에 붙입니다.
+   - 항목을 줄이려면 { ... }, 한 덩어리를 통째로 지웁니다.
+   - 고친 뒤 저장하고 브라우저에서 새로고침하면 바로 반영됩니다.
+   - 화면이 하얗게 비면 따옴표나 쉼표가 빠진 곳이 있는지 확인합니다.
+------------------------------------------------------------------ */
+const 내용 = {
+  // 강조색. 비워 두면 시안의 기본 색을 씁니다. 예: "#1f4fd8"
+  강조색: "",
+
+  이름: "남승기",
+  영문이름: "NAM SEUNG KI",
+  직함: "안양대학교 통계데이터사이언스학과 · 개발자 지원",
+  // 한 줄 소개는 짧은 한 문장. 예: "질문에서 시작해, 숫자로 답합니다."
+  한줄소개: "데이터를 분석하고 웹서비스로 구현하는 개발자",
+  // 분야는 가운뎃점으로 나열. 예: "데이터 분석가 지망 · 수요 예측, 회귀분석 · R, Python, SQL"
+  분야: "개발자 · 웹페이지 구현 및 데이터 분석 · HTML, CSS, JavaScript, RStudio",
+  소개글: "안양대학교 통계데이터사이언스학과 소속입니다. HTML, CSS, JavaScript를 활용해 Fresh Fit 웹페이지를 디자인하고 제작했습니다. RStudio, C, SPSS, SAS, Java를 다룹니다.",
+  // 사진 파일을 이 HTML 파일과 같은 폴더에 두고 파일 이름을 적습니다. 비워 두면 이름 첫 글자가 나옵니다.
+  사진: "",
+
+  // 프로젝트 수, 수상, 자격증, 전공 학점, 현장실습 중 세 가지. 두 가지만 써도 됩니다.
+  숫자: [
+    { 값: "4명", 설명: "Fresh Fit 프로젝트 팀" },
+    { 값: "6개", 설명: "도출한 식생활 유형" },
+    { 값: "0.750", 설명: "랜덤포레스트 AUC" }
+  ],
+
+  프로젝트제목: "프로젝트",
+  프로젝트: [
+    {
+      제목: "Fresh Fit — 데이터 기반 맞춤형 식재료 관리",
+      구분: "통계경진대회 · 캡스톤디자인",
+      기간: "[확인 필요: 프로젝트 수행 기간]",
+      요약: "1인 가구의 식생활과 식재료 소비를 분석하고 맞춤형 식재료 관리 웹서비스를 구현했습니다.",
+      세부: [
+        ["문제", "1인 가구의 식생활 유형과 영양 충족도 및 음식물쓰레기 배출 특성을 분석하고, 결과를 개인 맞춤형 식재료 구매 가이드로 연결하는 서비스를 구현했습니다."],
+        ["자료", "식품소비행태조사(2025, 한국농촌경제연구원)와 국민건강영양조사(2024, 질병관리청)를 사용했습니다. 음식물쓰레기 분석 표본은 1,011명이고 영양 분석 표본은 875명입니다. 원자료의 열 수는 [확인 필요: 원자료 열 수]입니다."],
+        ["방법", "결측값 처리와 파생변수 생성을 수행하고, 영양 분석에서 에너지 섭취량 기준 이상치 17명을 제외했습니다. Gower 거리를 이용한 k-메도이드 군집화, 다중 선형 회귀, 로지스틱 회귀, 랜덤포레스트를 적용했습니다. 실루엣 계수와 5겹 교차검증 AUC로 평가했습니다."],
+        ["결과", "6개 군집의 실루엣 계수는 0.757이었습니다. 랜덤포레스트 AUC는 0.750으로 전체 변수를 사용한 로지스틱 회귀의 0.691보다 0.059 높았습니다."],
+        ["내 역할", "4인 팀에서 웹페이지 디자인 및 제작과 자료조사를 맡았습니다. HTML, CSS, JavaScript를 활용해 웹사이트의 화면과 페이지를 구현했습니다."]
+      ],
+      링크: "https://luxury-phoenix-ad1946.netlify.app/#home",
+      링크이름: "Fresh Fit 웹사이트 보기"
+    }
+  ],
+
+  역량제목: "개발·분석 역량",
+  역량: [
+    { 이름: "웹 개발", 항목: ["HTML", "CSS", "JavaScript"] },
+    { 이름: "프로그래밍 언어", 항목: ["C", "Java"] },
+    { 이름: "통계·분석 도구", 항목: ["RStudio", "SPSS", "SAS"] }
+  ],
+
+  이력제목: "학력·수상·자격증",
+  이력: [
+    { 기간: "[확인 필요: 재학 기간]", 제목: "통계데이터사이언스학과", 기관: "안양대학교", 설명: "" },
+    { 기간: "2026년", 제목: "통계경진대회 최우수상", 기관: "[확인 필요: 주최 기관]", 설명: "Fresh Fit 프로젝트로 수상했습니다." },
+    { 기간: "[확인 필요: 취득 시기]", 제목: "컴퓨터활용능력 1급", 기관: "[확인 필요: 발급 기관]", 설명: "" },
+    { 기간: "[확인 필요: 취득 시기]", 제목: "TOEIC 750점", 기관: "[확인 필요: 응시·발급 정보]", 설명: "" },
+    { 기간: "[확인 필요: 취득 시기]", 제목: "한국사능력검정시험 심화 2급", 기관: "[확인 필요: 발급 기관]", 설명: "" },
+    { 기간: "[확인 필요: 취득 시기]", 제목: "ITQ 자격증", 기관: "[확인 필요: 발급 기관]", 설명: "[확인 필요: 취득 과목 및 등급]" }
+  ],
+
+  // 주소가 없는 항목은 { ... }, 한 덩어리를 통째로 지웁니다.
+  연락처: [
+    { 이름: "이메일", 표시: "namsk051310@naver.com", 주소: "mailto:namsk051310@naver.com" }
+  ]
+};
+/* ------------------------------ 내용 끝 ------------------------------ */
+</script>
+<style>
+:root { --accent: #5eead4; --bg: #0c1220; --card: #151d30; --ink: #eef2f8; --sub: #94a0b8; --line: #263049; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--ink); line-height: 1.7; word-break: keep-all;
+  font-family: "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif; font-size: 16px; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 28px; }
+nav { position: sticky; top: 0; background: rgba(12, 18, 32, .9); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); z-index: 5; }
+nav .wrap { display: flex; gap: 24px; padding-top: 14px; padding-bottom: 14px; font-size: 14px; flex-wrap: wrap; }
+nav a { color: var(--sub); }
+nav .me { color: var(--ink); font-weight: 800; margin-right: auto; }
+header { display: grid; grid-template-columns: 1fr 300px; gap: 48px; align-items: center; padding: 84px 0 56px; }
+.role { display: inline-block; border: 1px solid var(--accent); color: var(--accent); border-radius: 999px; padding: 4px 14px; font-size: 13px; margin: 0 0 22px; }
+h1 { font-size: 64px; line-height: 1.1; margin: 0 0 6px; letter-spacing: -.03em; font-weight: 800; }
+.en { color: var(--sub); font-size: 18px; margin: 0 0 26px; letter-spacing: .04em; }
+.lead { font-size: 23px; line-height: 1.55; margin: 0 0 14px; font-weight: 600; }
+.field { font-size: 15px; font-weight: 700; color: var(--accent); margin: 0 0 14px; }
+.intro { color: var(--sub); margin: 0; max-width: 640px; }
+.photo { width: 300px; height: 380px; object-fit: cover; border-radius: 20px; border: 1px solid var(--line); }
+.photo-empty { display: flex; align-items: center; justify-content: center; background: linear-gradient(140deg, var(--card), #1e2a47); color: var(--accent); font-size: 110px; font-weight: 800; }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; }
+.stats div { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 22px 24px; }
+.stats b { display: block; font-size: 38px; line-height: 1.2; color: var(--accent); font-weight: 800; }
+.stats span { color: var(--sub); font-size: 14px; }
+section { padding: 72px 0 0; }
+h2 { font-size: 30px; margin: 0 0 26px; letter-spacing: -.02em; display: flex; align-items: baseline; gap: 14px; }
+h2 i { font-style: normal; font-size: 14px; color: var(--accent); letter-spacing: .1em; }
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 18px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 26px; display: flex; flex-direction: column; transition: transform .15s, border-color .15s; }
+.card:hover { transform: translateY(-3px); border-color: var(--accent); }
+.card .meta { display: flex; justify-content: space-between; gap: 10px; font-size: 13px; color: var(--sub); margin-bottom: 14px; }
+.tag { background: color-mix(in srgb, var(--accent) 14%, transparent); color: var(--accent); border-radius: 6px; padding: 2px 9px; font-weight: 700; }
+.card h3 { font-size: 18px; line-height: 1.45; margin: 0 0 10px; }
+.card p { margin: 0 0 14px; color: var(--sub); font-size: 15px; }
+.detail { margin: 0 0 16px; font-size: 14px; border-top: 1px solid var(--line); padding-top: 12px; }
+.detail dt { color: var(--accent); font-size: 12px; font-weight: 700; margin-top: 8px; }
+.detail dd { margin: 0; color: var(--ink); }
+.more { margin-top: auto; font-size: 14px; font-weight: 700; }
+.groups { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
+.group { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 24px; }
+.group h3 { margin: 0 0 14px; font-size: 17px; }
+.group ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.group li { border: 1px solid var(--line); border-radius: 8px; padding: 5px 11px; font-size: 14px; color: var(--sub); }
+.rows { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 8px 26px; }
+.row { display: grid; grid-template-columns: 170px 1fr; gap: 20px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.row:last-child { border-bottom: 0; }
+.row .when { color: var(--accent); font-size: 14px; font-variant-numeric: tabular-nums; padding-top: 2px; }
+.row b { display: block; }
+.row span { display: block; color: var(--sub); font-size: 14.5px; }
+.contact { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+.contact li { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 18px 22px; }
+.c-name { display: block; color: var(--sub); font-size: 13px; }
+footer { padding: 64px 0; color: var(--sub); font-size: 13px; }
+@media (max-width: 800px) {
+  header { grid-template-columns: 1fr; padding-top: 48px; }
+  .photo { width: 180px; height: 228px; order: -1; }
+  h1 { font-size: 44px; } .lead { font-size: 19px; }
+  .row { grid-template-columns: 1fr; gap: 2px; }
+  .cards { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+<div id="page"></div>
+<script>
+// 아래는 화면을 그리는 부분입니다. 고치지 않아도 됩니다.
+const 글 = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const 목록 = (a, f) => (a || []).map(f).join("");
+if (내용.강조색) document.documentElement.style.setProperty("--accent", 내용.강조색);
+document.title = 내용.이름 + " 포트폴리오";
+const 사진 = () => 내용.사진
+  ? `<img class="photo" src="${글(내용.사진)}" alt="${글(내용.이름)} 사진">`
+  : `<div class="photo photo-empty">${글((내용.이름 || "").slice(0, 1))}</div>`;
+const 분야 = () => 내용.분야 ? `<p class="field">${글(내용.분야)}</p>` : "";
+const 세부표 = p => (p.세부 && p.세부.length)
+  ? `<dl class="detail">${목록(p.세부, d => `<dt>${글(d[0])}</dt><dd>${글(d[1])}</dd>`)}</dl>` : "";
+const 링크 = p => p.링크
+  ? `<a class="more" href="${글(p.링크)}" target="_blank" rel="noopener">${글(p.링크이름 || "자세히 보기")} ↗</a>` : "";
+const 연락처 = () => 목록(내용.연락처, c =>
+  `<li><span class="c-name">${글(c.이름)}</span><a href="${글(c.주소)}" target="_blank" rel="noopener">${글(c.표시)}</a></li>`);
+document.getElementById("page").innerHTML = `
+<nav><div class="wrap">
+  <a class="me" href="#top">${글(내용.이름)}</a>
+  <a href="#work">${글(내용.프로젝트제목)}</a><a href="#skill">${글(내용.역량제목)}</a>
+  <a href="#record">${글(내용.이력제목)}</a><a href="#contact">연락처</a>
+</div></nav>
+<div class="wrap" id="top">
+  <header>
+    <div>
+      <p class="role">${글(내용.직함)}</p>
+      <h1>${글(내용.이름)}</h1>
+      <p class="en">${글(내용.영문이름)}</p>
+      <p class="lead">${글(내용.한줄소개)}</p>
+      ${분야()}
+      <p class="intro">${글(내용.소개글)}</p>
+    </div>
+    ${사진()}
+  </header>
+  <div class="stats">${목록(내용.숫자, n => `<div><b>${글(n.값)}</b><span>${글(n.설명)}</span></div>`)}</div>
+
+  <section id="work">
+    <h2><i>01</i>${글(내용.프로젝트제목)}</h2>
+    <div class="cards">${목록(내용.프로젝트, p => `<article class="card">
+      <div class="meta"><span class="tag">${글(p.구분)}</span><span>${글(p.기간)}</span></div>
+      <h3>${글(p.제목)}</h3>
+      <p>${글(p.요약)}</p>
+      ${세부표(p)}${링크(p)}
+    </article>`)}</div>
+  </section>
+
+  <section id="skill">
+    <h2><i>02</i>${글(내용.역량제목)}</h2>
+    <div class="groups">${목록(내용.역량, g => `<div class="group"><h3>${글(g.이름)}</h3><ul>${목록(g.항목, x => `<li>${글(x)}</li>`)}</ul></div>`)}</div>
+  </section>
+
+  <section id="record">
+    <h2><i>03</i>${글(내용.이력제목)}</h2>
+    <div class="rows">${목록(내용.이력, r => `<div class="row"><div class="when">${글(r.기간)}</div><div><b>${글(r.제목)}</b><span>${글(r.기관)}</span>${r.설명 ? `<span>${글(r.설명)}</span>` : ""}</div></div>`)}</div>
+  </section>
+
+  <section id="contact">
+    <h2><i>04</i>연락처</h2>
+    <ul class="contact">${연락처()}</ul>
+  </section>
+  <footer>${글(내용.이름)} · ${글(내용.영문이름)}</footer>
+</div>`;
+</script>
+</body>
+</html>
